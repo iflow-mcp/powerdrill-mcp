@@ -1,5 +1,5 @@
 {
-  "name": "@powerdrillai/powerdrill-mcp",
+  "name": "@iflow-mcp/powerdrill-mcp",
   "version": "0.1.11",
   "description": "MCP server for Powerdrill dataset tools",
   "main": "dist/index.js",
